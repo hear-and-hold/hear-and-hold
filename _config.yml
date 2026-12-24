@@ -1,0 +1,6 @@
+title: Hear & Hold
+description: Support and privacy for the Hear & Hold podcast app
+theme: jekyll-theme-minimal
+exclude:
+  - README.md
+  - SECURITY.md

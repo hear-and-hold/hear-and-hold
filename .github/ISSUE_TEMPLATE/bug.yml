@@ -1,0 +1,63 @@
+name: Report a problem
+description: Something in Hear & Hold does not work as it should.
+title: "[Bug] "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues are public. Do not paste API keys, private feed addresses or personal details** (your name, email, phone, address or Apple ID). Remove them from screenshots too.
+
+        For a security problem, do not use this form. Use "Report a vulnerability" on the Security tab.
+  - type: input
+    id: app_version
+    attributes:
+      label: App version
+      description: In the app, Settings > About.
+      placeholder: "1.0 (1)"
+    validations:
+      required: true
+  - type: input
+    id: ios_version
+    attributes:
+      label: iOS version
+      description: In iOS, Settings > General > About.
+      placeholder: "26.0"
+    validations:
+      required: true
+  - type: input
+    id: iphone_model
+    attributes:
+      label: iPhone model
+      placeholder: "iPhone 16"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What you did, in order.
+      placeholder: |
+        1. Open ...
+        2. Tap ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Which AI option you use (Apple Intelligence, your own key, none), and the show's name if it only happens with one show. Do not paste the feed address if it is private.
+    validations:
+      required: false

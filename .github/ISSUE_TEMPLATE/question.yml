@@ -1,0 +1,30 @@
+name: Ask a question
+description: Ask how something works, or what the app can do.
+title: "[Question] "
+labels: ["question", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues are public. Do not paste API keys, private feed addresses or personal details** (your name, email, phone, address or Apple ID).
+
+        Please search the existing issues and read the support page first. For a security problem, do not use this form. Use "Report a vulnerability" on the Security tab.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: input
+    id: app_version
+    attributes:
+      label: App version (if it matters)
+      description: In the app, Settings > About.
+    validations:
+      required: false
+  - type: input
+    id: iphone_model
+    attributes:
+      label: iPhone model and iOS version (if it matters)
+    validations:
+      required: false
