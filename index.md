@@ -46,7 +46,7 @@ your own API key for Claude (Anthropic), OpenAI or Gemini (Google) in Settings â
 you pay that provider directly, at its prices. The app shows an estimate before a long run, and you
 can set a monthly cap and see a running total. The app asks before it sends anything to a provider
 the first time. The developer is not paid and receives nothing.
-With no AI at all, everything else works, and a snip keeps its transcript text.
+With no AI at all, everything else works, and a snip still shows its words from the transcript.
 
 **Which iPhones have Apple Intelligence?**
 Apple Intelligence needs an iPhone that supports it, such as iPhone 15 Pro or later, with it turned
@@ -54,9 +54,11 @@ on in iOS Settings, in a language and region Apple supports. Check Apple's own l
 On other iPhones, use your own key or no AI.
 
 **Where do transcripts come from?**
-From the show's feed when the publisher provides one. Otherwise the app can make one on your iPhone
-with Apple's transcriber. The phone can only do this while the app is open or playing, so a
-transcript may not be ready before you press play.
+Your iPhone makes them, with Apple's transcriber, while the app is open or playing. To get one, tap
+Generate Transcript in the player's menu or in the menu of a downloaded episode. When you save a snip
+in an episode that has no transcript yet, the app makes one by itself, and the snip then shows its
+words and gets its note. The app downloads the episode for this. It waits for Wi-Fi, unless you turned
+off Wi-Fi Only for Automatic Downloads in Settings â€º Downloads.
 
 **How does iCloud sync work?**
 The app keeps your library in your own iCloud (the CloudKit private database) so your iPhones
