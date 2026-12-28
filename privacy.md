@@ -5,7 +5,7 @@ permalink: /privacy
 
 # Hear & Hold privacy policy
 
-Effective date: December 23, 2026
+Effective date: December 28, 2026
 
 Hear & Hold is a podcast app for iPhone. This page says what the app does with your information.
 The short version: you need no account, and without one the developer receives nothing. Your library
@@ -25,6 +25,7 @@ Unless you use iCloud sync or sign in to a server, these are kept on your iPhone
 - your settings, your Kids Mode PIN (in the iOS Keychain), and any AI provider key you enter (in the
   iOS Keychain)
 - a record of your AI use, so the app can show your spending and cap
+- the date the app asked Apple for your age range, if it had to (see "Your age range" below)
 - performance reports that iOS produces for the app. They are stored on your iPhone and contain
   measurements and app states, not episode titles, transcripts or feed addresses. They leave your
   iPhone only if you share them yourself in Settings › Diagnostics.
@@ -51,6 +52,16 @@ If you have not signed in to a Hear & Hold server, the developer cannot see any 
 - **Crash and usage reports.** If you turned on "Share With App Developers" in iOS Settings
   (Privacy & Security › Analytics & Improvements), Apple may give the developer anonymous reports
   about crashes and usage. Those come from Apple, not from the app. You can turn this off in iOS.
+
+## Your age range
+
+In some places, such as Texas, and California from January 1, 2027, the law has apps ask for an age range
+when they are first opened. If Apple says such a law applies to you, the app asks Apple for yours: under 13, 13 to
+15, 16 to 17, or 18 and older. Depending on where you live, Apple asks you first or answers by itself. The
+app never learns your birthday. It doesn't keep the answer or send it to anyone: it keeps only the date it
+asked, on your iPhone and outside your backups, so that it asks again only after a year. The app works the
+same for every age range. Settings › Delete All Data removes the date. You manage your age range in iOS
+Settings › your name › Personal Information › Age Range for Apps.
 
 ## What goes to the AI provider you choose
 
